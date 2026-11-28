@@ -585,7 +585,7 @@ function onRequestSession() {
     return navigator.xr
         .requestSession("immersive-ar", {
             requiredFeatures: ["local-floor"],
-            optionalFeatures: ["hand-tracking", "layers", "mesh-detection", "depth-sensing", "shared"],
+            optionalFeatures: ["hand-tracking", "layers", "mesh-detection", "depth-sensing", "shared", "gaze-tracking"],
         })
         .then((session) => {
 	    isXRMode = true;
